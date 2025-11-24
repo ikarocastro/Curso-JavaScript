@@ -44,4 +44,3 @@ console.log(y)
 
 
 //Isso é uma ARROW FUNCTION   lINHA 21
-
